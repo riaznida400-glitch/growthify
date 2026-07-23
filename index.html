@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Growthify Solutions — Marketing & Development Agency</title>
+<meta name="description" content="Growthify Solutions is a full-service marketing and development agency working with businesses across the US and Canada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header>
+  <div class="nav wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Growthify Solutions logo" loading="lazy">
+      <div class="name">Growthify Solutions<span>Marketing &amp; Development</span></div>
+    </a>
+    <nav class="links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <div class="nav-drop" id="servicesDrop">
+        <button type="button" class="nav-drop-trigger" id="servicesDropBtn" aria-expanded="false">Services
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mega-panel">
+        <div class="mega-col"><h5>Marketing & Growth</h5>
+          <a href="performance-marketing.html"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>Performance Marketing</a>
+          <a href="lead-generation.html"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18l-7 9v6l-4 2v-8L3 4z"/></svg></span>Lead Generation</a>
+          <a href="ai-solutions-automation.html"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></span>AI Solutions &amp; Automation</a>
+        </div>
+        <div class="mega-col"><h5>Brand & Commerce</h5>
+          <a href="branding-strategy.html"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 1-4.5 4.5L17.5 20 12 17l-5.5 3 1-6.5L3 9l6-1 3-6z"/></svg></span>Branding &amp; Strategy</a>
+          <a href="amazon-services.html"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>Amazon Services</a>
+        </div>
+        <div class="mega-col"><h5>Build & Development</h5>
+          <a href="web-development.html"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>Web Development</a>
+          <a href="app-development.html"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>App Development</a>
+        </div>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div style="display:flex; align-items:center; gap:10px;">
+      <div class="nav-social">
+        <a href="https://www.instagram.com/ourgrowthifysolutions?igsh=MTBoaWIzcGJra3dqeA==" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.facebook.com/share/1AwrrF9ZHb/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5h2.7l.5-3.5h-3.2V7.8c0-1 .3-1.8 1.8-1.8H15V3z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@growthify6?_r=1&_t=ZS-988oyTjsyu8" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3v9.8a3.7 3.7 0 1 1-3-3.63"/><path d="M16 3c.4 2.2 2 3.8 4.2 4.1"/></svg>
+        </a>
+      </div>
+      <a href="contact.html" class="btn btn-primary" style="display:none" id="navCtaDesktop">Book a growth call</a>
+      <a href="contact.html" class="btn btn-dark" id="navCtaAlways">Book a growth call</a>
+      <button class="burger" id="burgerBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Growthify Solutions logo" loading="lazy">
+      <span style="color:#fff; font-family:'Space Grotesk',sans-serif; font-weight:700;">Growthify Solutions</span>
+    </div>
+    <button class="close-btn" id="closeMenuBtn" aria-label="Close menu">&times;</button>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <div class="mm-services-label">Services</div>
+  <a href="ai-solutions-automation.html" class="mm-sub">AI Solutions &amp; Automation</a>
+  <a href="performance-marketing.html" class="mm-sub">Performance Marketing</a>
+  <a href="lead-generation.html" class="mm-sub">Lead Generation</a>
+  <a href="branding-strategy.html" class="mm-sub">Branding &amp; Strategy</a>
+  <a href="amazon-services.html" class="mm-sub">Amazon Services</a>
+  <a href="app-development.html" class="mm-sub">App Development</a>
+  <a href="web-development.html" class="mm-sub">Web Development</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" style="margin-top:24px; text-align:center; background:var(--grad); color:#08130E; border-radius:999px; border-bottom:none;">Book a growth call</a>
+  <div style="display:flex; gap:14px; justify-content:center; margin-top:28px;">
+    <a href="https://www.instagram.com/ourgrowthifysolutions?igsh=MTBoaWIzcGJra3dqeA==" target="_blank" rel="noopener" aria-label="Instagram" style="border-bottom:none; width:46px; height:46px; border:1px solid var(--line); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a href="https://www.facebook.com/share/1AwrrF9ZHb/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" style="border-bottom:none; width:46px; height:46px; border:1px solid var(--line); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5h2.7l.5-3.5h-3.2V7.8c0-1 .3-1.8 1.8-1.8H15V3z"/></svg>
+    </a>
+    <a href="https://www.tiktok.com/@growthify6?_r=1&_t=ZS-988oyTjsyu8" target="_blank" rel="noopener" aria-label="TikTok" style="border-bottom:none; width:46px; height:46px; border:1px solid var(--line); border-radius:50%; display:flex; align-items:center; justify-content:center;">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3v9.8a3.7 3.7 0 1 1-3-3.63"/><path d="M16 3c.4 2.2 2 3.8 4.2 4.1"/></svg>
+    </a>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Serving businesses across the US and Canada</div>
+        <h1>Growth, <em>built</em> and measured.</h1>
+        <p class="lead">Growthify Solutions is a full service marketing and development agency. We build the campaigns, the sites, the apps and the automations, then show you exactly what they are doing in a dashboard built for your business.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Book a free growth call</a>
+          <a href="#results" class="btn btn-ghost" style="color:#fff; border-color:rgba(255,255,255,0.25);">See the dashboard</a>
+        </div>
+        <div class="hero-note">
+          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="#8CF2A6" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> One team, seven services</div>
+          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="#8CF2A6" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Real numbers, not guesswork</div>
+        </div>
+      </div>
+      <div class="hero-stage reveal">
+        <div class="device-float">
+          <div class="device-tilt" id="deviceTilt">
+            <div class="monitor">
+              <div class="monitor-cam"></div>
+              <div class="screen">
+
+                <div class="slide active" data-slide="0">
+                  <div class="hero-card-top">
+                    <div class="label">Leads dashboard</div>
+                    <div class="live"><span class="dot"></span> Sample view</div>
+                  </div>
+                  <div class="hero-kpis">
+                    <div class="hero-kpi"><div class="n" data-count="248">0</div><div class="l">Leads this month <span class="up">+18%</span></div></div>
+                    <div class="hero-kpi"><div class="n" data-count="94">0</div><div class="l">Growth score <span class="up">+6%</span></div></div>
+                  </div>
+                  <div class="hero-chart">
+                    <svg viewBox="0 0 300 90" preserveAspectRatio="none">
+                      <defs>
+                        <linearGradient id="heroFill0" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#22C55E" stop-opacity="0.35"/>
+                          <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+                        </linearGradient>
+                      </defs>
+                      <path d="M0,70 L30,62 L60,66 L90,48 L120,52 L150,34 L180,38 L210,20 L240,26 L270,10 L300,14 L300,90 L0,90 Z" fill="url(#heroFill0)"/>
+                      <path class="slide-line" d="M0,70 L30,62 L60,66 L90,48 L120,52 L150,34 L180,38 L210,20 L240,26 L270,10 L300,14" fill="none" stroke="#8CF2A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="slide" data-slide="1">
+                  <div class="hero-card-top">
+                    <div class="label">Revenue dashboard</div>
+                    <div class="live"><span class="dot"></span> Sample view</div>
+                  </div>
+                  <div class="hero-kpis">
+                    <div class="hero-kpi"><div class="n" data-count="41250">0</div><div class="l">Revenue tracked <span class="up">+24%</span></div></div>
+                    <div class="hero-kpi"><div class="n" data-count="4.2">0</div><div class="l">Return per dollar spent <span class="up">+9%</span></div></div>
+                  </div>
+                  <div class="hero-chart">
+                    <svg viewBox="0 0 300 90" preserveAspectRatio="none">
+                      <defs>
+                        <linearGradient id="heroFill1" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+                          <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+                        </linearGradient>
+                      </defs>
+                      <path d="M0,78 L30,70 L60,74 L90,54 L120,58 L150,40 L180,44 L210,24 L240,30 L270,12 L300,18 L300,90 L0,90 Z" fill="url(#heroFill1)"/>
+                      <path class="slide-line" d="M0,78 L30,70 L60,74 L90,54 L120,58 L150,40 L180,44 L210,24 L240,30 L270,12 L300,18" fill="none" stroke="#0EA5E9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="slide" data-slide="2">
+                  <div class="hero-card-top">
+                    <div class="label">Traffic dashboard</div>
+                    <div class="live"><span class="dot"></span> Sample view</div>
+                  </div>
+                  <div class="hero-kpis">
+                    <div class="hero-kpi"><div class="n" data-count="12480">0</div><div class="l">Site visits <span class="up">+31%</span></div></div>
+                    <div class="hero-kpi"><div class="n" data-count="63">0</div><div class="l">Leads reply within a day <span class="up">+5%</span></div></div>
+                  </div>
+                  <div class="hero-chart">
+                    <svg viewBox="0 0 300 90" preserveAspectRatio="none">
+                      <defs>
+                        <linearGradient id="heroFill2" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#8CF2A6" stop-opacity="0.35"/>
+                          <stop offset="100%" stop-color="#8CF2A6" stop-opacity="0"/>
+                        </linearGradient>
+                      </defs>
+                      <path d="M0,66 L30,68 L60,58 L90,60 L120,44 L150,48 L180,30 L210,34 L240,16 L270,20 L300,8 L300,90 L0,90 Z" fill="url(#heroFill2)"/>
+                      <path class="slide-line" d="M0,66 L30,68 L60,58 L90,60 L120,44 L150,48 L180,30 L210,34 L240,16 L270,20 L300,8" fill="none" stroke="#8CF2A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+            <div class="monitor-stand"><div class="neck"></div><div class="base"></div></div>
+          </div>
+        </div>
+        <div class="slide-dots">
+          <button class="sdot active" data-i="0" aria-label="Show leads dashboard"></button>
+          <button class="sdot" data-i="1" aria-label="Show revenue dashboard"></button>
+          <button class="sdot" data-i="2" aria-label="Show traffic dashboard"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="results light-on-dark" id="results">
+    <div class="results-video-bg" aria-hidden="true">
+      <video autoplay muted loop playsinline preload="auto"
+             poster="https://images.pexels.com/videos/3129671/free-video-3129671.jpg?auto=compress&amp;cs=tinysrgb&amp;h=627&amp;fit=crop&amp;w=1200"
+             onerror="this.closest('.results-video-bg').style.display='none';">
+        <source src="https://videos.pexels.com/video-files/3129671/3129671-uhd_2560_1440_30fps.mp4" type="video/mp4">
+      </video>
+      <div class="results-video-scrim"></div>
+    </div>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">The dashboard</span>
+        <h2>See your growth, live.</h2>
+        <p>This is the kind of dashboard we build inside every Growthify project, so results are never a mystery. The view below uses sample numbers to show you how it works. Ask us and we will show you a real one.</p>
+      </div>
+
+      <div class="dash reveal">
+        <div class="dash-top">
+          <div class="dash-tabs" role="tablist" aria-label="Dashboard metric">
+            <button class="dash-tab active" data-tab="leads">Leads</button>
+            <button class="dash-tab" data-tab="revenue">Revenue</button>
+            <button class="dash-tab" data-tab="traffic">Traffic</button>
+          </div>
+          <div class="dash-live"><span class="dot"></span> Sample data, updated for illustration</div>
+        </div>
+
+        <div class="dash-grid">
+          <div class="dash-chart-card">
+            <div class="dash-chart-head">
+              <div>
+                <div class="n" id="dashBigNum">0</div>
+                <div class="l" id="dashBigLabel">New leads, last 30 days</div>
+              </div>
+              <div class="dash-badge" id="dashBadge">&#9650; 18% vs last month</div>
+            </div>
+            <svg viewBox="0 0 560 160" preserveAspectRatio="none" style="width:100%; height:auto;">
+              <defs>
+                <linearGradient id="dashFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path id="dashArea" fill="url(#dashFill)" d=""/>
+              <path id="dashPath" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d=""/>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#22C55E"/>
+                <stop offset="100%" stop-color="#0EA5E9"/>
+              </linearGradient>
+            </svg>
+          </div>
+
+          <div class="dash-side">
+            <div class="dash-stat">
+              <div class="n" data-count="63">0</div>
+              <div class="l">Percent of leads that reply within a day</div>
+              <div class="dash-bar-track"><div class="dash-bar-fill" data-fill="63"></div></div>
+            </div>
+            <div class="dash-stat">
+              <div class="n" data-count="7">0</div>
+              <div class="l">Active campaigns running right now</div>
+              <div class="dash-bar-track"><div class="dash-bar-fill" data-fill="70"></div></div>
+            </div>
+            <div class="dash-stat">
+              <div class="n" data-count="4.2">0</div>
+              <div class="l">Average return for every dollar spent</div>
+              <div class="dash-bar-track"><div class="dash-bar-fill" data-fill="84"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="dash-foot">Numbers shown are a sample for demonstration. Your dashboard is built around your own business and your own numbers.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag" style="color:#0EA5E9;">Why Growthify</span>
+        <h2>Built to make growth easy to see.</h2>
+      </div>
+      <div class="why-inner">
+        <div class="why-photo reveal">
+          <img src="assets/images/why-growthify.jpg" alt="Team reviewing Google Business Profile performance analytics" loading="lazy">
+          <div class="photo-overlay"></div>
+          <div class="photo-caption">One team behind every project<span>Strategy, build and marketing, together</span></div>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <span class="n">01</span>
+            <h3>Full service, one team</h3>
+            <p>Marketing, branding, apps and websites, handled by people who already know your business.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="n">02</span>
+            <h3>Real dashboards, real numbers</h3>
+            <p>You will always be able to see what is working and what is not, in plain numbers.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="n">03</span>
+            <h3>Built for US and Canada</h3>
+            <p>We work with businesses on both sides of the border and know how each market runs.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="n">04</span>
+            <h3>Direct access, no runaround</h3>
+            <p>You talk to the people doing the work, not a chain of account managers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="clients-video" id="client-stories">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag" style="color:#0EA5E9;">Client stories</span>
+        <h2>Hear it from the people we work with.</h2>
+        <p>Short videos from real clients, added here as they come in. The three clips below are stock placeholders, not real clients, just to show how this section will look once yours are added.</p>
+      </div>
+      <div class="video-grid">
+
+        <div class="video-card reveal">
+          <div class="video-media">
+            <span class="video-tag">Placeholder</span>
+            <video controls preload="metadata" playsinline poster="https://images.pexels.com/videos/6773475/brainstorming-business-business-people-businessmen-6773475.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=627&amp;fit=crop&amp;w=1200" onerror="this.parentElement.classList.add('video-error')">
+              <source src="https://videos.pexels.com/video-files/6773475/6773475-uhd_2560_1440_30fps.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="video-info">
+            <div class="video-label">Team collaboration, sample clip</div>
+            <div class="video-sub">Stock footage placeholder &mdash; swap for a real client video anytime</div>
+          </div>
+        </div>
+
+        <div class="video-card reveal">
+          <div class="video-media">
+            <span class="video-tag">Placeholder</span>
+            <video controls preload="metadata" playsinline poster="https://images.pexels.com/videos/8033854/adult-brainstorming-business-child-8033854.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=627&amp;fit=crop&amp;w=1200" onerror="this.parentElement.classList.add('video-error')">
+              <source src="https://videos.pexels.com/video-files/8033854/8033854-uhd_2560_1440_25fps.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="video-info">
+            <div class="video-label">Strategy session, sample clip</div>
+            <div class="video-sub">Stock footage placeholder &mdash; swap for a real client video anytime</div>
+          </div>
+        </div>
+
+        <div class="video-card reveal">
+          <div class="video-media">
+            <span class="video-tag">Placeholder</span>
+            <video controls preload="metadata" playsinline poster="https://images.pexels.com/videos/7989439/pexels-photo-7989439.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=627&amp;fit=crop&amp;w=1200" onerror="this.parentElement.classList.add('video-error')">
+              <source src="https://videos.pexels.com/video-files/7989439/7989439-hd_1920_1080_25fps.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="video-info">
+            <div class="video-label">Working through the details, sample clip</div>
+            <div class="video-sub">Stock footage placeholder &mdash; swap for a real client video anytime</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="home-cta-banner">
+    <div class="wrap reveal">
+      <span class="eyebrow" style="justify-content:center; margin-bottom:16px;"><span class="dot"></span> Free, no obligation call</span>
+      <h2>Ready to grow?</h2>
+      <p>Tell us a little about your business and we will set up your free growth call.</p>
+      <a href="contact.html" class="btn btn-primary">Get in touch</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <img src="assets/logo.png" alt="Growthify Solutions logo" loading="lazy">
+          <div>
+            <div class="name">Growthify Solutions</div>
+            <div style="font-size:0.8rem; margin-top:2px;">Marketing and development, built to grow.</div>
+          </div>
+        </div>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/ourgrowthifysolutions?igsh=MTBoaWIzcGJra3dqeA==" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1AwrrF9ZHb/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5h2.7l.5-3.5h-3.2V7.8c0-1 .3-1.8 1.8-1.8H15V3z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@growthify6?_r=1&_t=ZS-988oyTjsyu8" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3v9.8a3.7 3.7 0 1 1-3-3.63"/><path d="M16 3c.4 2.2 2 3.8 4.2 4.1"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h4>Company</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="foot-col">
+          <h4>Services</h4>
+          <a href="ai-solutions-automation.html">AI Solutions &amp; Automation</a>
+          <a href="performance-marketing.html">Performance Marketing</a>
+          <a href="lead-generation.html">Lead Generation</a>
+          <a href="branding-strategy.html">Branding &amp; Strategy</a>
+          <a href="amazon-services.html">Amazon Services</a>
+          <a href="app-development.html">App Development</a>
+          <a href="web-development.html">Web Development</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Growthify Solutions. All rights reserved.</span>
+      <span>Serving businesses across the US and Canada.</span>
+    </div>
+    <div style="text-align:center; margin-top:22px; padding-top:18px; border-top:1px solid var(--line); font-size:0.8rem; color:var(--slate-2);">
+      Powered by <b style="color:#fff;">Growthify Solutions</b>
+    </div>
+  </div>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>
